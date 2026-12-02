@@ -3,6 +3,7 @@
 <p align="center">
   <a href="#featured-projects">Featured projects</a> ·
   <a href="#tech-stack">Tech stack</a> ·
+  <a href="#github-skills">GitHub Skills</a> ·
   <a href="#certificates">Certificates</a> ·
   <a href="https://github.com/AsadDeving?tab=repositories">All repositories</a>
 </p>
@@ -33,6 +34,61 @@ I’m a Software Engineering student at Turin Polytechnic University in Tashkent
 | Mobile | AI and data | Development |
 | --- | --- | --- |
 | `Kotlin` · `Jetpack Compose` · `Kotlin Multiplatform` | `Python` · `Jupyter` · `OpenCV` · `YOLOv8` | `Gradle` · `Git` · `GitHub Actions` |
+
+## GitHub Skills
+
+Practice repositories from GitHub Skills, grouped by topic.
+
+<details>
+<summary><strong>Git and collaboration</strong> (9)</summary>
+
+- [Introduction to GitHub](https://github.com/AsadDeving/skills-introduction-to-github)
+- [Introduction to Git](https://github.com/AsadDeving/skills-introduction-to-git)
+- [Markdown](https://github.com/AsadDeving/skills-communicate-using-markdown)
+- [Pull request reviews](https://github.com/AsadDeving/skills-review-pull-requests)
+- [Merge conflicts](https://github.com/AsadDeving/skills-resolve-merge-conflicts)
+- [Repository management](https://github.com/AsadDeving/skills-introduction-to-repository-management)
+- [GitHub Pages](https://github.com/AsadDeving/skills-github-pages)
+- [Codespaces](https://github.com/AsadDeving/skills-code-with-codespaces)
+- [Migrate an Azure DevOps repository](https://github.com/AsadDeving/skills-migrate-ado-repository)
+
+</details>
+
+<details>
+<summary><strong>GitHub Actions and delivery</strong> (6)</summary>
+
+- [First GitHub Actions workflow](https://github.com/AsadDeving/skills-hello-github-actions)
+- [Automated testing](https://github.com/AsadDeving/skills-test-with-actions)
+- [JavaScript actions](https://github.com/AsadDeving/skills-write-javascript-actions)
+- [Reusable workflows](https://github.com/AsadDeving/skills-reusable-workflows)
+- [Workflow artifacts](https://github.com/AsadDeving/skills-workflow-artifacts)
+- [Publish Docker images](https://github.com/AsadDeving/skills-publish-docker-images)
+
+</details>
+
+<details>
+<summary><strong>Repository security</strong> (3)</summary>
+
+- [Secret scanning](https://github.com/AsadDeving/skills-introduction-to-secret-scanning)
+- [CodeQL](https://github.com/AsadDeving/skills-introduction-to-codeql)
+- [Supply chain security](https://github.com/AsadDeving/skills-secure-repository-supply-chain)
+
+</details>
+
+<details>
+<summary><strong>GitHub Copilot</strong> (9)</summary>
+
+- [Getting started](https://github.com/AsadDeving/skills-getting-started-with-github-copilot)
+- [Code review](https://github.com/AsadDeving/skills-copilot-code-review)
+- [MCP integration](https://github.com/AsadDeving/skills-integrate-mcp-with-copilot)
+- [Customize Copilot](https://github.com/AsadDeving/skills-customize-your-github-copilot-experience)
+- [Copilot CLI](https://github.com/AsadDeving/skills-create-applications-with-the-copilot-cli)
+- [Idea to merge](https://github.com/AsadDeving/skills-idea-to-merge-with-the-copilot-app)
+- [Modernize legacy code](https://github.com/AsadDeving/skills-modernize-your-legacy-code-with-github-copilot)
+- [Copilot Spaces](https://github.com/AsadDeving/skills-scale-institutional-knowledge-using-copilot-spaces)
+- [Build with agent mode](https://github.com/AsadDeving/skills-build-applications-w-copilot-agent-mode)
+
+</details>
 
 ## Certificates
 
