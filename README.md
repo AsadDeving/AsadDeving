@@ -2,6 +2,7 @@
 
 <p align="center">
   <a href="#featured-projects">Featured projects</a> ·
+  <a href="#university-coursework">University coursework</a> ·
   <a href="#tech-stack">Tech stack</a> ·
   <a href="#github-skills">GitHub Skills</a> ·
   <a href="#certificates">Certificates</a> ·
@@ -28,6 +29,18 @@ I’m a Software Engineering student at Turin Polytechnic University in Tashkent
 | --- | --- |
 | **[Clothing Detection](https://github.com/AsadDeving/detect_topClothes)** | Real-time upper-body clothing detection from webcam or video using YOLOv8 and OpenCV. |
 | **[House Price Prediction](https://github.com/AsadDeving/Houses-Pricing-Predict-Model)** | A machine-learning notebook for estimating residential property prices. |
+
+## University coursework
+
+GitHub Classroom assignments from Turin Polytechnic University in Tashkent.
+
+| Course | Assignment | What I implemented |
+| --- | --- | --- |
+| Object-Oriented Programming | [Vending Machine](https://github.com/ttpu/vending-machine-AsadDeving) | Java classes for drink selection, cards and vending operations. |
+| Internet of Things | [Lab 1 · ESP32 input and output](https://github.com/ttpu-iot/lab1-AsadDeving) | LED and button control, light sensor readings and serial input. |
+| Internet of Things | [Lab 2 · HTTP and ThingSpeak](https://github.com/ttpu-iot/lab2-AsadDeving) | ESP32 control of LEDs using cloud data over HTTP and JSON. |
+| Internet of Things | [Lab 3 · MQTT and LCD](https://github.com/ttpu-iot/lab3-AsadDeving) | MQTT publishing and subscriptions, plus a display for received messages. |
+| Internet of Things | [Lab 4 · Blynk and OTA](https://github.com/ttpu-iot/lab4-AsadDeving) | Blynk dashboard controls and over-the-air updates for an ESP32. |
 
 ## Tech stack
 
